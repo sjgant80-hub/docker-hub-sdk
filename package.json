@@ -1,0 +1,34 @@
+{
+  "name": "@ai-native-solutions/docker-hub-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sovereign SDK wrapper for Docker Hub",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "DevOps",
+    "docker-hub",
+    "sovereign",
+    "estate",
+    "ai-native-solutions"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/docker-hub-sdk.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
